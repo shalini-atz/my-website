@@ -328,6 +328,27 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .fact p { margin: 0; color: var(--muted); }
 .fact--blue { background: #e4eeff; }
 .fact--pink { background: #ffe6f2; }
+.fact--lime { background: #f1f8d2; }
+
+.roles { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+
+.roles a,
+.roles .role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 12px;
+  padding: 10px 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  background: var(--paper);
+  text-decoration: none;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.roles a:hover { background: var(--pink); transform: translateX(3px); }
+.roles span { color: var(--muted); font-size: 0.9rem; font-weight: 600; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; padding: 0; list-style: none; }
 

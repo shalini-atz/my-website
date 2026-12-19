@@ -5,31 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Linguasing | Shalini</title>
-  <link rel="stylesheet" href="../../style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Parisienne&display=swap">
+  <link rel="stylesheet" href="../../home.css">
   <link rel="stylesheet" href="../../project.css">
 
 </head>
 
 <body>
-  <div id="soft-aurora" aria-hidden="true"></div>
-
-  <header class="site-header project-header">
-    <a class="back-link" href="../../index.html#projects">
-      ← Back to projects
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="../../index.html#about">About</a>
-      <a href="../../index.html#projects">Projects</a>
-      <a href="../../index.html#contact">Contact</a>
-    </nav>
-
-
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../../index.html">Shalini</a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a href="/foodmap/">Food Map</a>
+        <a href="../../index.html#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="project-page">
+  <main class="project-page wrap">
+    <a class="back-link" href="../../index.html#projects">← Back to projects</a>
+    <div class="project-kicker"><span class="pill">Figma design</span><span class="pill">App concept</span></div>
     <h1>Linguasing</h1>
 
-    <p>
+    <p class="lead">
       A Figma concept that combines music discovery with language learning,
       allowing listeners to explore song lyrics in different writing systems.
     </p>
@@ -44,12 +46,12 @@
       </figure>
 
       <div class="story-copy">
-        <h2>The Idea</h2>
+        <h2>The idea</h2>
         <p>
-          As a long-time listener of Kpop (8 years) and being curious about music in languages
-          I cannot even speak, I always found myself, trying to search for translations or learning
-          through different websites and youtube videos on how to sing a song that I love. Unfortunately,
-          all these solutions either lacked one feature, but had another feature which I enjoyed, so I
+          As a long-time K-pop listener (8 years) who is curious about music in languages
+          I can’t speak, I always found myself searching for translations or learning
+          how to sing a song I love through different websites and YouTube videos. Unfortunately,
+          each of these had one feature I enjoyed but lacked another, so I
           settled for switching between sites and videos. The idea of Linguasing is to combine all these
           features into one.
         </p>
@@ -63,10 +65,10 @@
           Users can switch between Hangul (Korean
           writing system), romanisation or a combined view. The
           colour treatment distinguishes each representation while keeping the
-          original lyrics visually prominent and easy to follow. This helps with
-          the initial learning stages of trying to sing a song, with a writing
-          system the user is familiar with, but then once a user is confident about
-          their reading skills, they can try to learn by directly reading Hangul,
+          original lyrics visually prominent and easy to follow. This helps in
+          the first stages of learning a song, using a writing
+          system the user is already familiar with. Once they are confident in
+          their reading skills, they can move on to reading Hangul directly,
           for example. 
         </p>
       </div>
@@ -84,13 +86,13 @@
       <figure>
         <img
           src="../../images/Hangul.png"
-          alt="Linguasing loading, home and song-library screens"
+          alt="The word Hangul written in Korean letters with its romanisation"
         >
-        <figcaption>The loading, discovery and song-library experience.</figcaption>
+        <figcaption>Hangul and its romanisation, side by side.</figcaption>
       </figure>
 
       <div class="story-copy">
-        <h2>The Plan</h2>
+        <h2>The plan</h2>
         <p>
           I would build Linguasing with <strong class="pink-highlight">Vue.js</strong>
           for the interface and a <strong class="pink-highlight">Node.js/Express</strong>
@@ -110,9 +112,15 @@
 
   </main>
 
-  <footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Shalini · Designed &amp; built by me</span>
+      <nav aria-label="Footer">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#contact">Contact</a>
+      </nav>
+    </div>
   </footer>
-
-  <script type="module" src="../../soft-aurora.js"></script>
 </body>
 </html>

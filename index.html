@@ -2,238 +2,212 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1"
-  >
-
-  <meta
-    name="description"
-    content="Shalini's personal portfolio and web development projects."
-  >
-
-  <title>Shalini | Creative Developer</title>
-
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shalini | Portfolio</title>
+  <meta name="claude:search" content="A personal portfolio homepage for a UI/UX designer and full-stack developer. Visitors read about her, browse project case studies and find contact links. Editorial scrapbook look on a warm off-white background with a huge condensed PORTFOLIO headline, a handwritten script accent, pastel folder icons around a portrait and bold outlined cards.">
+  <meta name="description" content="Shalini's portfolio: UI/UX design and full-stack development projects by a Technical Computer Science student at the University of Twente.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Parisienne&family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="home.css">
 </head>
 
 <body>
-  <div id="soft-aurora" aria-hidden="true"></div>
-    <header class="site-header">
-
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="#top">Shalini</a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="/foodmap/">Food Map</a>
         <a href="#contact">Contact</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <section class="portfolio-hero">
-      <div class="hero-copy">
-        <p class="eyebrow">Hello, I’m Shalini!</p>
-        <p class="eyebrow2">I'm an Aspiring:</p>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <div>
+        <div class="hero-title">
+          <span class="script" aria-hidden="true">Shalini's</span>
+          <h1>Portfolio</h1>
+        </div>
 
-        <h1>
-          UI/UX Designer/<br>
-          <span>Full-Stack Developer</span>
-        </h1>
+        <p class="hero-role">UI/UX Designer <span>&amp;</span> Full-Stack Developer</p>
 
-        <p class="hero-description">
-          Passionate about understanding people’s needs and solving problems.
+        <p class="hero-text">
+          Passionate about understanding people’s needs and solving problems,
+          from the first user interview to the finished code.
         </p>
 
-        <div class="hero-details">
-          <p>
-            <strong>Bachelor</strong>
-            Technical Computer Science @ Univeristy of Twente
-          </p>
+        <div class="hero-actions">
+          <a class="select-btn" href="#contact">Let's connect</a>
 
-          <p>
-            <strong>Skills</strong>
-            Python, Java, Vue.js, HTML, CSS, PostgreSQL, and currently learning: Laravel and PHP
-          </p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/shalini-m-8m1t/" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
+            </a>
+            <a href="https://github.com/shalini-atz" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="mailto:shalinimacharla8@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+          </div>
         </div>
       </div>
 
-  
-      <div class="portrait">
-        <div class="portrait-outline" aria-hidden="true"></div>
+      <div class="hero-visual">
+        <a class="folder f1" href="#projects"><i></i><span>ui-ux_01</span></a>
+        <a class="folder f2" href="#projects"><i></i><span>full-stack_02</span></a>
+        <a class="folder f3" href="#projects"><i></i><span>embedded_03</span></a>
+        <a class="folder f4" href="#about"><i></i><span>about-me_04</span></a>
 
-        <img
-          src="images/Picture_Of_Me.jpg"
-          alt="Portrait of Shalini"
-        >
+        <div class="photo-frame">
+          <img src="images/Picture_Of_Me.jpg" alt="Portrait of Shalini">
+        </div>
+
+        <div class="cursor" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M3 2l7 19 2.6-7.9L20.5 10z" fill="#e8559c" stroke="#151515" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>Shalini</span>
+        </div>
       </div>
     </section>
 
+    <!-- ABOUT -->
+    <section id="about" class="about wrap">
+      <div class="about-grid">
+        <div class="about-main panel">
+          <h2 class="script">Hi, I’m Shalini!</h2>
+          <p>
+            I’m a <strong>third-year Technical Computer Science student</strong> at the University of Twente
+            with a passion for full-stack development and UI/UX design.
+          </p>
+          <p>
+            I enjoy the whole process of building a digital product: understanding the problem, thinking
+            through how people will use it, and bringing the solution to life through code. I’m also curious
+            about embedded systems and the ways software can interact with the physical world.
+          </p>
+          <p>
+            Working with others is a big part of what motivates me. I’m comfortable contributing as a team
+            member or stepping into a leadership role when needed, and I try to create an environment where
+            people can share ideas, learn from one another and do their best work.
+          </p>
+          <h3 class="about-sub">Hobbies</h3>
+          <p>
+            When I’m away from my computer, I’m usually watching <span class="note"><button class="note-trigger" type="button" aria-expanded="false">Formula 1</button><span class="note-card"><span class="note-titlebar"><span>✦ Race weekend</span><span aria-hidden="true">▽ ○ ×</span></span><span class="note-body"><img src="images/Mercedes_F1.jpg" alt="A Formula 1 car"><span>My favourite way to spend a Sunday.</span></span></span></span>, listening to <span class="note note--music"><button class="note-trigger" type="button" aria-expanded="false">ATEEZ</button><span class="note-card"><span class="note-titlebar"><span>✦ Favourite song</span><span aria-hidden="true">▽ ○ ×</span></span><span class="note-body"><iframe title="ATEEZ song on Spotify" src="https://open.spotify.com/embed/track/3lnok1hUcplIhIqAHhqOis?utm_source=generator" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></span></span></span>,
+            or attempting to read <span class="note note--book"><button class="note-trigger" type="button" aria-expanded="false">classics</button><span class="note-card"><span class="note-titlebar"><span>✦ Currently reading</span><span aria-hidden="true">▽ ○ ×</span></span><span class="note-body"><img src="images/Book.jpg" alt="The book I’m currently reading" class="tall"></span></span></span> (a new hobby I’m trying to pick up).
+          </p>
+        </div>
 
-  <main class="page-content">
-    <section id="about" class="content-card">
+        <div class="facts">
+          <div class="fact panel fact--blue">
+            <span class="pill pill--dark">Bachelor</span>
+            <p>Technical Computer Science<br>University of Twente</p>
+          </div>
 
-      <h2>About me</h2>
-      <p>
-        I’m a third-year Technical Computer Science student at the University of Twente with a passion for 
-        full-stack development and UI/UX design. I enjoy the whole process of building a digital product: 
-        understanding the problem, thinking through how people will use it, and bringing the solution to life 
-        through code. I’m also curious about embedded systems and the ways software can interact with the physical
-        world.</p>
+          <div class="fact panel fact--pink">
+            <span class="pill pill--dark">Skills</span>
+            <ul class="chips">
+              <li>Python</li><li>Java</li><li>Vue.js</li><li>HTML</li><li>CSS</li><li>PostgreSQL</li><li>Figma</li>
+            </ul>
+            <p style="margin-top:14px">Currently learning</p>
+            <ul class="chips">
+              <li class="learning">Laravel</li><li class="learning">PHP</li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
-        <h3>Soft Skills</h3>
-        <p>Working with others is a big part of what motivates me. I’m comfortable contributing as a team
-        member or stepping into a leadership role when needed. Either way, I try to create an environment where
-        people can share ideas, learn from one another, and do their best work.</p>
-        
-        <h3>Hobbies</h3>
-        <p>When I’m away from my computer, 
-        I’m usually watching 
-        <span class="note">
-          <button class="note-trigger" type="button">Formula 1</button>
-          <span class="note-card">
-            <span class="note-titlebar">✦ RACE WEEKEND <span>▽ ○ ×</span></span>
-            <span class="note-body">
-              <img src="images/Mercedes_F1.jpg" alt="Formula 1">
-              <span>My favourite way to spend a Sunday.</span>
-            </span>
-          </span>
-        </span>
-        , listening to 
-
-        <span class="note note--music">
-          <button class="note-trigger" type="button">ATEEZ</button>
-          <span class="note-card">
-            <span class="note-titlebar">✦ FAVOURITE SONG <span>▽ ○ ×</span></span>
-            <span class="note-body">
-            <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3lnok1hUcplIhIqAHhqOis?utm_source=generator&si=db8b339203c74c78" 
-            width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; 
-            encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-            </span>
-          </span>
-        </span>
-        , or attempting to read
-        
-        <span class="note note--book">
-          <button class="note-trigger" type="button">classics</button>
-          <span class="note-card">
-            <span class="note-titlebar">✦ CURRENTLY READING <span>▽ ○ ×</span></span>
-            <span class="note-body">
-              <img src="images/Book.jpg" alt="Book">
-            </span>
-        </span>(a new hobby
-        I'm trying to pick up).</p>
-      </p>
     </section>
 
-    <section id="projects" class="content-card">
-      <h2>My projects</h2>
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="big-title"><span class="script">Selected</span>My projects</h2>
+          <p>Design concepts, hardware prototypes and full-stack builds from university and my own time.</p>
+        </div>
 
-      <div class="project-list">
-        <article class="project-card">
-          <img
-            src="images/BasketballIcon.png"
-            alt="Basketball Shooting Guidance App"
-          >
+        <div class="project-grid">
+          <a class="project" href="Projects/Basketball/index.html">
+            <div class="project-img"><img src="images/Basketball2.png" alt="Testing the basketball app with players outdoors"><span class="pill">UI/UX design</span></div>
+            <div class="project-body">
+              <h3>Basketball Shooting Guidance App</h3>
+              <p>A concept that helps beginner players practise their shooting technique and get clear, understandable feedback.</p>
+              <div class="project-meta"><div class="tags"><span>User research</span><span>Prototyping</span></div><span class="arrow" aria-hidden="true">→</span></div>
+            </div>
+          </a>
 
-          <div class="project-card-content">
-            <h3>
-              <a href="Projects/Basketball/index.html">
-                Basketball Shooting Guidance App (UI/UX Design)
-              </a>
-            </h3>
-          </div>
-        </article>
+          <a class="project" href="Projects/Linguasing/index.html">
+            <div class="project-img" style="--c:#1d1d22"><img class="fit" src="images/Linguasing1.png" alt="Linguasing app screens"><span class="pill">Figma design</span></div>
+            <div class="project-body">
+              <h3>Linguasing</h3>
+              <p>Music discovery meets language learning: explore song lyrics across different writing systems.</p>
+              <div class="project-meta"><div class="tags"><span>Figma</span><span>App concept</span></div><span class="arrow" aria-hidden="true">→</span></div>
+            </div>
+          </a>
 
-        <article class="project-card">
-          <img
-            src="images/LinguasingIcon.png"
-            alt="Screenshot of the Linguasing project"
-          >
-
-          <div class="project-card-content">
-            <h3>
-              <a href="Projects/Linguasing/index.html">
-                Linguasing (Figma Design)
-              </a>
-            </h3>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img
-            src="images/I-SPI.jpg"
-            alt="Screenshot of my third project"
-          >
-
-          <div class="project-card-content">
-            <h3>
-              <a href="Projects/I-SPI/index.html">
-                I-SPI (Embedded Systems)
-              </a>
-            </h3>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <img
-            src="images/QuotesGarden.png"
-            alt="Screenshot of my 4th project"
-          >
-
-          <div class="project-card-content">
-            <h3>
-              <a href="Projects/QuotesGarden/index.html">
-                Quotes Garden (Mobile App) (IN PROGRESS)
-              </a>
-            </h3>
-          </div>
-        </article>
+          <a class="project" href="Projects/I-SPI/index.html">
+            <div class="project-img"><img src="images/I-SPI.jpg" alt="The I-SPI head-worn prototype" style="object-position:50% 40%"><span class="pill">Embedded systems</span></div>
+            <div class="project-body">
+              <h3>I-SPI</h3>
+              <p>A head-worn prototype that helps visually impaired people find nearby objects with voice, vision and sound.</p>
+              <div class="project-meta"><div class="tags"><span>Hardware</span><span>Sensors</span></div><span class="arrow" aria-hidden="true">→</span></div>
+            </div>
+          </a>
 
 
-        <article class="project-card">
-          <img
-            src="images/TaskM.png"
-            alt="Screenshot of my 4th project"
-          >
-
-          <div class="project-card-content">
-            <h3>
-              <a href="Projects/TaskManSys/index.html">
-                Task Management System (Full-Stack) (IN PROGRESS)
-              </a>
-            </h3>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
+    <!-- TOOLKIT BAND -->
+    <div class="marquee" aria-label="Toolkit: Python, Java, Vue.js, HTML, CSS, PostgreSQL, Figma, Laravel, PHP">
+      <div aria-hidden="true">
+        <span>Python</span><span>Java</span><span>Vue.js</span><span>HTML &amp; CSS</span><span>PostgreSQL</span><span>Figma</span><span>Laravel</span><span>PHP</span>
+        <span>Python</span><span>Java</span><span>Vue.js</span><span>HTML &amp; CSS</span><span>PostgreSQL</span><span>Figma</span><span>Laravel</span><span>PHP</span>
+      </div>
+    </div>
 
+    <!-- CONTACT -->
+    <section id="contact" class="contact wrap">
+      <div class="contact-card panel">
+        <div>
+          <h2 class="big-title"><span class="script">Let’s</span>Work together</h2>
+          <p>Have a project, an internship or just want to chat about design and code? I’d love to hear from you.</p>
+        </div>
 
-    <section id="contact" class="content-card">
-      <h2>Contact me</h2>
-
-      <a class="button" href="mailto:shalinimacharla8@.gmail.com">
-        Email: shalinimacharla8@gmail.com
-      </a>
-      <br>
-
-      <a class="button" href="https://www.linkedin.com/in/shalini-m-8m1t/">
-        LinkedIn
-      </a>
-      <br>
-      <a class="button" href="https://github.com/shalini-atz">
-        Github
-      </a>
-
+        <div class="contact-links">
+          <a href="mailto:shalinimacharla8@gmail.com"><span>Email<small>shalinimacharla8@gmail.com</small></span><span aria-hidden="true">→</span></a>
+          <a href="https://www.linkedin.com/in/shalini-m-8m1t/"><span>LinkedIn<small>shalini-m-8m1t</small></span><span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/shalini-atz"><span>GitHub<small>shalini-atz</small></span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Shalini · Designed &amp; built by me</span>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="/foodmap/">Food Map</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
   </footer>
-
-
-  <script type="module" src="soft-aurora.js"></script>
-
-
-  <script src="script.js"></script>
+  <script>
+    // Tap or click a hobby to open its pop-up; tap anywhere else to close it.
+    document.addEventListener('click', (e) => {
+      const btn = e.target.closest('.note-trigger');
+      document.querySelectorAll('.note.open').forEach((n) => {
+        if (!btn || n !== btn.parentElement) { n.classList.remove('open'); n.firstElementChild.setAttribute('aria-expanded', 'false'); }
+      });
+      if (btn) { const open = btn.parentElement.classList.toggle('open'); btn.setAttribute('aria-expanded', String(open)); }
+    });
+  </script>
 </body>
 </html>

@@ -5,32 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Basketball Shooting Guidance App | Shalini</title>
-  <link rel="stylesheet" href="../../style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Parisienne&display=swap">
+  <link rel="stylesheet" href="../../home.css">
   <link rel="stylesheet" href="../../project.css">
 
 </head>
 
 <body>
-  <div id="soft-aurora" aria-hidden="true"></div>
-
-  <header class="site-header project-header">
-    <a class="back-link" href="../../index.html#projects">
-      ← Back to projects
-    </a>
-    <nav aria-label="Main navigation">
-      <a href="../../index.html#about">About</a>
-      <a href="../../index.html#projects">Projects</a>
-      <a href="../../index.html#contact">Contact</a>
-    </nav>
-
-
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="../../index.html">Shalini</a>
+      <nav aria-label="Main navigation">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a href="/foodmap/">Food Map</a>
+        <a href="../../index.html#contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="project-page">
+  <main class="project-page wrap">
+    <a class="back-link" href="../../index.html#projects">← Back to projects</a>
+    <div class="project-kicker"><span class="pill">UI/UX design</span><span class="pill">Vue.js</span></div>
     <h1>Basketball Shooting Guidance App</h1>
 
-    <p>
-      A UI/UX concept that helps beginner basketball players practice their
+    <p class="lead">
+      A UI/UX concept that helps beginner basketball players practise their
       shooting technique and receive clear, understandable feedback.
     </p>
 
@@ -40,7 +42,7 @@
           src="../../images/Basketball1.png"
           alt="A player practising a basketball shot outdoors"
         >
-        <figcaption>Observing how players practice independently.</figcaption>
+        <figcaption>Observing how players practise independently.</figcaption>
       </figure>
 
       <div class="story-copy">
@@ -51,7 +53,7 @@
           movement, so we explored how digital guidance could make independent
           practice more useful. Through interviews, demos, lo-fi and hi-fi 
           prototyping, we built an application based on multiple rounds of
-          user-feedback.
+          user feedback.
         </p>
       </div>
     </section>
@@ -62,25 +64,25 @@
         <p>
           The recording flow guides the player into frame, provides practical
           setup tips and keeps the most important actions visible. When the head
-          and feet of a player are visible, the camera visible to the player will
-          have a green outline, indicating that the player is in the correct position.
+          and feet of a player are visible, the camera view shown to the player
+          gets a green outline, indicating that the player is in the correct position.
         </p>
         <p>
           Once the recording starts, the player takes a shot and stops the recording.
-          The following screen will include all the feedback the player needs on his form
-          and this is calculated by using Mediapipe's Pose Estimation and getting the angles
+          The following screen will include all the feedback the player needs on their form.
+          This is calculated using MediaPipe's pose estimation and getting the angles
           of the knees and elbows to check if they are within the suggested limits of a 
           research paper we were referencing.
         </p>
         <p>
-          Whilst testing our lo-fi prototype,
-          we as a team, realised that we missed out a clearly obvious point, that one of our
-          test users had pointed out immediately: You get yourself into position, but
+          While testing our lo-fi prototype,
+          we realised as a team that we had missed an obvious point, which one of our
+          test users noticed immediately: You get yourself into position, but
           then you have to go back and press the start button!
         </p>
         <p>
-          So for our hi-fi prototyping, we shifted more of our focus onto the flow of the
-          product overall, instead of trying to add the most impressive features.
+          So for our hi-fi prototype, we shifted our focus to the overall flow of the
+          product, instead of trying to add the most impressive features.
         </p>
       </div>
 
@@ -103,9 +105,9 @@
       </figure>
 
       <div class="story-copy">
-        <h2>The Tools</h2>
+        <h2>The tools</h2>
         <p>
-         For the high fidelity prototype, we built a web application with <strong class="pink-highlight">Vue.js</strong> and used <strong class="pink-highlight">Google MediaPipe Pose</strong>
+         For the high-fidelity prototype, we built a web application with <strong class="pink-highlight">Vue.js</strong> and used <strong class="pink-highlight">Google MediaPipe Pose</strong>
          to track body landmarks and analyse shooting form. Browser tools allowed us to access the
          camera, record video, display visual feedback, and store recordings locally. We tested the prototypes
          with participants and used observations and interviews, including some voice recordings, to guide
@@ -136,9 +138,15 @@
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Shalini · Designed &amp; built by me</span>
+      <nav aria-label="Footer">
+        <a href="../../index.html#about">About</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a href="../../index.html#contact">Contact</a>
+      </nav>
+    </div>
   </footer>
-
-  <script type="module" src="../../soft-aurora.js"></script>
 </body>
 </html>

@@ -13,12 +13,18 @@
 .back-link:hover { color: var(--pink-deep); }
 
 .project-kicker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.project-kicker .pill + .pill::before { content: "· "; color: var(--pink-deep); }
 
 .project-page h1 {
   font-family: var(--display);
   font-size: clamp(3rem, 9vw, 7rem);
-  line-height: 0.95;
+  line-height: 1.15;
   text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-color: var(--pink-deep);
+  text-decoration-thickness: 0.1em;
+  text-underline-offset: 0.08em;
+  text-decoration-skip-ink: none;
 }
 
 .project-page .lead {
@@ -69,7 +75,7 @@
 .pink-highlight {
   padding: 0 0.15em;
   font-weight: 700;
-  background: linear-gradient(transparent 55%, var(--pink) 55%);
+  background: linear-gradient(transparent 55%, var(--mark) 55%);
 }
 
 

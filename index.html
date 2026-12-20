@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shalini | Portfolio</title>
-  <meta name="claude:search" content="A personal portfolio homepage for a UI/UX designer and full-stack developer. Visitors read about her, browse project case studies and find contact links. Editorial scrapbook look on a warm off-white background with a huge condensed PORTFOLIO headline, a handwritten script accent, pastel folder icons around a portrait and bold outlined cards.">
+  <meta name="claude:search" content="A personal portfolio homepage for a UI/UX designer and full-stack developer. Visitors read about her, browse project case studies and find contact links. Clean editorial look on a warm off-white background with a huge condensed pink PORTFOLIO headline, a portrait, thin divider lines, project cards on a black band and small pixel-style pop-up windows for hobbies.">
   <meta name="description" content="Shalini's portfolio: UI/UX design and full-stack development projects by a Technical Computer Science student at the University of Twente.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="#top">Shalini</a>
+      <a class="logo" href="#top" aria-label="Shalini Macharla, home">SM</a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
@@ -30,11 +30,10 @@
     <section class="hero wrap">
       <div>
         <div class="hero-title">
-          <span class="script" aria-hidden="true">Shalini's</span>
-          <h1>Portfolio</h1>
+          <h1><span class="hero-name">Shalini's</span> <span class="hero-sub">Portfolio</span></h1>
         </div>
 
-        <p class="hero-role">UI/UX Designer <span>&amp;</span> Full-Stack Developer</p>
+        <p class="hero-role">UI/UX Designer <span>·</span> Full-Stack Developer <span>·</span> Embedded Systems</p>
 
         <p class="hero-text">
           Passionate about understanding people’s needs and solving problems,
@@ -42,7 +41,7 @@
         </p>
 
         <div class="hero-actions">
-          <a class="select-btn" href="#contact">Let's connect</a>
+          <a class="btn" href="#contact">Let's connect</a>
 
           <div class="socials">
             <a href="https://www.linkedin.com/in/shalini-m-8m1t/" aria-label="LinkedIn">
@@ -62,35 +61,25 @@
       </div>
 
       <div class="hero-visual">
-        <a class="folder f1" href="#projects"><i></i><span>ui-ux_01</span></a>
-        <a class="folder f2" href="#projects"><i></i><span>full-stack_02</span></a>
-        <a class="folder f3" href="#projects"><i></i><span>embedded_03</span></a>
-        <a class="folder f4" href="#about"><i></i><span>about-me_04</span></a>
-
         <div class="photo-frame">
           <img src="images/Picture_Of_Me.jpg" alt="Portrait of Shalini">
-        </div>
-
-        <div class="cursor" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M3 2l7 19 2.6-7.9L20.5 10z" fill="#e8559c" stroke="#151515" stroke-width="1.5" stroke-linejoin="round"/></svg>
-          <span>Shalini</span>
         </div>
       </div>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="about wrap">
+      <h2 class="script">About me</h2>
       <div class="about-grid">
-        <div class="about-main panel">
-          <h2 class="script">Hi, I’m Shalini!</h2>
+        <div class="about-main">
           <p>
             I’m a <strong>third-year Technical Computer Science student</strong> at the University of Twente
             with a passion for full-stack development and UI/UX design.
           </p>
           <p>
             I enjoy the whole process of building a digital product: understanding the problem, thinking
-            through how people will use it, and bringing the solution to life through code. I’m also curious
-            about embedded systems and the ways software can interact with the physical world.
+            through how people will use it, and bringing the solution to life through code. I also love embedded
+            systems and the hands-on process of getting components to work together.
           </p>
           <p>
             Working with others is a big part of what motivates me. I’m comfortable contributing as a team
@@ -104,32 +93,26 @@
           </p>
         </div>
 
-        <div class="facts">
-          <div class="fact panel fact--blue">
-            <span class="pill pill--dark">Bachelor</span>
-            <p>Technical Computer Science<br>University of Twente</p>
+        <dl class="facts">
+          <div>
+            <dt>Studying</dt>
+            <dd>Technical Computer Science<br>University of Twente</dd>
           </div>
-
-          <div class="fact panel fact--pink">
-            <span class="pill pill--dark">Skills</span>
-            <ul class="chips">
-              <li>Python</li><li>Java</li><li>Vue.js</li><li>HTML</li><li>CSS</li><li>PostgreSQL</li><li>Figma</li>
-            </ul>
-            <p style="margin-top:14px">Currently learning</p>
-            <ul class="chips">
-              <li class="learning">Laravel</li><li class="learning">PHP</li>
-            </ul>
+          <div>
+            <dt>Roles</dt>
+            <dd>
+              <ul class="roles">
+                <li><strong>Full-stack developer intern</strong> · GreenSecure, Hengelo</li>
+                <li><strong>Content writer</strong> · <a href="https://www.utwente.nl/en/stories/authors/5208480/shalini/">UT Student Stories ↗</a></li>
+                <li><strong>Ambassador</strong> · <a href="https://www.herfuture.nl/">HerFuture ↗</a></li>
+              </ul>
+            </dd>
           </div>
-
-          <div class="fact panel fact--lime">
-            <span class="pill pill--dark">Roles</span>
-            <ul class="roles">
-              <li><div class="role"><strong>Full-stack developer intern</strong><span>GreenSecure, Hengelo</span></div></li>
-              <li><a href="https://www.utwente.nl/en/stories/authors/5208480/shalini/"><strong>Content writer</strong><span>UT Student Stories ↗</span></a></li>
-              <li><a href="https://www.herfuture.nl/"><strong>Ambassador</strong><span>HerFuture ↗</span></a></li>
-            </ul>
+          <div>
+            <dt>Skills</dt>
+            <dd>Python, Java, Vue.js, HTML, CSS, PostgreSQL, Figma<br>Embedded: Raspberry Pi, sensors and servos<br><span class="learning">Currently learning Laravel and PHP</span></dd>
           </div>
-        </div>
+        </dl>
       </div>
 
     </section>
@@ -138,35 +121,38 @@
     <section id="projects" class="projects">
       <div class="wrap">
         <div class="section-head">
-          <h2 class="big-title"><span class="script">Selected</span>My projects</h2>
+          <h2 class="big-title">Selected projects</h2>
           <p>Design concepts, hardware prototypes and full-stack builds from university and my own time.</p>
         </div>
 
         <div class="project-grid">
           <a class="project" href="Projects/Basketball/index.html">
-            <div class="project-img"><img src="images/Basketball2.png" alt="Testing the basketball app with players outdoors"><span class="pill">UI/UX design</span></div>
+            <div class="project-img"><img src="images/Basketball2.png" alt="Testing the basketball app with players outdoors"></div>
             <div class="project-body">
+              <span class="kicker">UI/UX design</span>
               <h3>Basketball Shooting Guidance App</h3>
               <p>A concept that helps beginner players practise their shooting technique and get clear, understandable feedback.</p>
-              <div class="project-meta"><div class="tags"><span>User research</span><span>Prototyping</span></div><span class="arrow" aria-hidden="true">→</span></div>
+              <span class="more">View project →</span>
             </div>
           </a>
 
           <a class="project" href="Projects/Linguasing/index.html">
-            <div class="project-img" style="--c:#1d1d22"><img class="fit" src="images/Linguasing1.png" alt="Linguasing app screens"><span class="pill">Figma design</span></div>
+            <div class="project-img" style="--c:#1d1d22"><img class="fit" src="images/Linguasing1.png" alt="Linguasing app screens"></div>
             <div class="project-body">
+              <span class="kicker">Figma design</span>
               <h3>Linguasing</h3>
               <p>Music discovery meets language learning: explore song lyrics across different writing systems.</p>
-              <div class="project-meta"><div class="tags"><span>Figma</span><span>App concept</span></div><span class="arrow" aria-hidden="true">→</span></div>
+              <span class="more">View project →</span>
             </div>
           </a>
 
           <a class="project" href="Projects/I-SPI/index.html">
-            <div class="project-img"><img src="images/I-SPI.jpg" alt="The I-SPI head-worn prototype" style="object-position:50% 40%"><span class="pill">Embedded systems</span></div>
+            <div class="project-img"><img src="images/I-SPI.jpg" alt="The I-SPI head-worn prototype" style="object-position:50% 40%"></div>
             <div class="project-body">
+              <span class="kicker">Embedded systems</span>
               <h3>I-SPI</h3>
               <p>A head-worn prototype that helps visually impaired people find nearby objects with voice, vision and sound.</p>
-              <div class="project-meta"><div class="tags"><span>Hardware</span><span>Sensors</span></div><span class="arrow" aria-hidden="true">→</span></div>
+              <span class="more">View project →</span>
             </div>
           </a>
 
@@ -175,19 +161,11 @@
       </div>
     </section>
 
-    <!-- TOOLKIT BAND -->
-    <div class="marquee" aria-label="Toolkit: Python, Java, Vue.js, HTML, CSS, PostgreSQL, Figma, Laravel, PHP">
-      <div aria-hidden="true">
-        <span>Python</span><span>Java</span><span>Vue.js</span><span>HTML &amp; CSS</span><span>PostgreSQL</span><span>Figma</span><span>Laravel</span><span>PHP</span>
-        <span>Python</span><span>Java</span><span>Vue.js</span><span>HTML &amp; CSS</span><span>PostgreSQL</span><span>Figma</span><span>Laravel</span><span>PHP</span>
-      </div>
-    </div>
-
     <!-- CONTACT -->
     <section id="contact" class="contact wrap">
-      <div class="contact-card panel">
+      <div class="contact-card">
         <div>
-          <h2 class="big-title"><span class="script">Let’s</span>Work together</h2>
+          <h2 class="big-title">Let’s work together</h2>
           <p>Have a project, an internship or just want to chat about design and code? I’d love to hear from you.</p>
         </div>
 
